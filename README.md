@@ -12,22 +12,6 @@ AeroSmart is a complete **IoT Home Automation System** built using **ESP32**, **
 
 Designed as a modular, scalable, and beginner-friendly IoT project for learning embedded systems, MQTT communication, and web-based device control.
 
----
-
-# 📸 Project Preview
-
-> Replace these with your screenshots.
-
-| Dashboard | Wokwi Circuit |
-|-----------|---------------|
-| ![](screenshots/dashboard.png) | ![](screenshots/wokwi.png) |
-
-| Mobile View | Architecture |
-|-------------|--------------|
-| ![](screenshots/mobile.png) | ![](screenshots/architecture.png) |
-
----
-
 # ✨ Features
 
 - ESP32-based Home Automation
